@@ -1,0 +1,20 @@
+name: MyTVRemote
+options:
+  bundleIdPrefix: com.mytv
+targets:
+  MyTVRemote:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources: [Sources]
+    info:
+      path: Sources/Info.plist
+      properties:
+        CFBundleDisplayName: "MyTV+ Remote"
+        NSBluetoothAlwaysUsageDescription: "MyTV+ Remote uses Bluetooth to scan for and connect to nearby BLE devices."
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.mytv.remote
+        SWIFT_VERSION: "5.0"
